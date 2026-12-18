@@ -1,0 +1,76 @@
+{
+    "\/index.php": {
+        "status": 200,
+        "title": "AC Repair and Heating in Dallas, TX | Frostember Heating and Air",
+        "description": "Need AC repair or heating help in Dallas, TX? Installs, repairs, tune ups, thermostats, ducts and mini splits. Request a quote and tell us what your home is doing.",
+        "h1": "AC and heating in Dallas, done properly.",
+        "canonical": "http:\/\/127.0.0.1:8102\/",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HVACBusiness",
+        "images": 26,
+        "img_missing_alt": 0,
+        "words": 1780
+    },
+    "\/services.php": {
+        "status": 200,
+        "title": "HVAC Services in Dallas, TX | Frostember Heating and Air",
+        "description": "AC repair and installation, furnace repair, heat pumps, tune ups, thermostats, ducts and mini splits across Dallas, TX and nearby areas.",
+        "h1": "Heating and cooling services in Dallas and nearby.",
+        "canonical": "http:\/\/127.0.0.1:8102\/services.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HVACBusiness",
+        "images": 15,
+        "img_missing_alt": 0,
+        "words": 848
+    },
+    "\/about.php": {
+        "status": 200,
+        "title": "About | Frostember Heating and Air, HVAC Contractor in Dallas, TX",
+        "description": "Meet the local heating and cooling team behind Frostember Heating and Air. Plain explanations, tidy work and straight answers for Dallas homes.",
+        "h1": "Local technicians who explain the problem before they fix it.",
+        "canonical": "http:\/\/127.0.0.1:8102\/about.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HVACBusiness",
+        "images": 6,
+        "img_missing_alt": 0,
+        "words": 352
+    },
+    "\/contact.php": {
+        "status": 200,
+        "title": "Contact | Frostember Heating and Air, AC Repair and Heating in Dallas, TX",
+        "description": "Request an AC or heating quote in Dallas, TX and nearby. Call or send a few details and we will get back to you.",
+        "h1": "Tell us what your home is doing.",
+        "canonical": "http:\/\/127.0.0.1:8102\/contact.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "HVACBusiness",
+        "images": 3,
+        "img_missing_alt": 0,
+        "words": 524
+    },
+    "\/thanks.php": {
+        "status": 200,
+        "title": "Thank you | Frostember Heating and Air",
+        "description": "We got your request.",
+        "h1": "Got it. We are on it.",
+        "canonical": "http:\/\/127.0.0.1:8102\/thanks.php",
+        "robots": "noindex, follow",
+        "og": 7,
+        "schema": "HVACBusiness",
+        "images": 1,
+        "img_missing_alt": 0,
+        "words": 128
+    },
+    "\/robots.txt": {
+        "status": 200
+    },
+    "\/sitemap.xml": {
+        "status": 200
+    },
+    "\/admin\/": {
+        "status": 302
+    }
+}
